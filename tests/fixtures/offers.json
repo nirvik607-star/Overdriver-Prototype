@@ -1,0 +1,32 @@
+[
+  {
+    "name": "doordash_good_route9",
+    "platform": "doordash",
+    "doc_type": "OFFER_CARD",
+    "raw_ocr_text": "DoorDash\n$14.50 Guaranteed (incl. tips)\nChipotle • Route 9 Marlboro\n3.1 mi total • Accept by 0:32"
+  },
+  {
+    "name": "doordash_bad_freehold_mall",
+    "platform": "doordash",
+    "doc_type": "OFFER_CARD",
+    "raw_ocr_text": "DoorDash\n$6.25 Guaranteed (incl. tips)\nCheesecake Factory • Freehold Mall\n7.8 mi total • Decline"
+  },
+  {
+    "name": "roadie_xd_new_brunswick",
+    "platform": "roadie",
+    "doc_type": "OFFER_CARD",
+    "raw_ocr_text": "Roadie XD Cross-Dock\nNew Brunswick, NJ\n$148.00 • 54.2 miles • 3 hrs 30 mins • 18 stops\nSubmit Offer"
+  },
+  {
+    "name": "ubereats_offer",
+    "platform": "ubereats",
+    "doc_type": "OFFER_CARD",
+    "raw_ocr_text": "Uber Eats\n$11.80 Includes expected tip\nDelivery (24 min) • 4.2 mi"
+  },
+  {
+    "name": "doordash_earnings_summary",
+    "platform": "doordash",
+    "doc_type": "EARNINGS_SUMMARY",
+    "raw_ocr_text": "DoorDash Dasher\nThis week $120.00\nDash time 6h 42m • Active time 5h 18m"
+  }
+]

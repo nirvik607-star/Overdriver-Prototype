@@ -1,0 +1,47 @@
+{
+  "corridors": {
+    "route_9_marlboro": {
+      "label": "Route 9 (Marlboro / Manalapan)",
+      "traffic_multiplier": 1.15,
+      "hotspot_lat": 40.315,
+      "hotspot_lng": -74.246
+    },
+    "route_18_east_brunswick": {
+      "label": "Route 18 (East Brunswick)",
+      "traffic_multiplier": 1.25,
+      "hotspot_lat": 40.428,
+      "hotspot_lng": -74.384
+    },
+    "freehold_mall": {
+      "label": "Freehold Raceway Mall",
+      "traffic_multiplier": 1.30,
+      "hotspot_lat": 40.251,
+      "hotspot_lng": -74.294
+    },
+    "new_brunswick_xd": {
+      "label": "New Brunswick Roadie XD Hotspot",
+      "traffic_multiplier": 1.20,
+      "hotspot_lat": 40.486,
+      "hotspot_lng": -74.451
+    },
+    "avenel_xd": {
+      "label": "Avenel Roadie XD Hotspot",
+      "traffic_multiplier": 1.20,
+      "hotspot_lat": 40.579,
+      "hotspot_lng": -74.277
+    }
+  },
+  "merchants": {
+    "cheesecake factory": { "avg_wait_min": 18, "corridor": "freehold_mall" },
+    "pf changs": { "avg_wait_min": 15, "corridor": "freehold_mall" },
+    "chipotle": { "avg_wait_min": 9, "corridor": "route_9_marlboro" },
+    "wingstop": { "avg_wait_min": 17, "corridor": "route_9_marlboro" },
+    "popeyes": { "avg_wait_min": 16, "corridor": "route_18_east_brunswick" },
+    "mcdonalds": { "avg_wait_min": 8, "corridor": "route_9_marlboro" },
+    "panera": { "avg_wait_min": 10, "corridor": "route_9_marlboro" },
+    "wawa": { "avg_wait_min": 5, "corridor": "route_9_marlboro" },
+    "home depot": { "avg_wait_min": 12, "corridor": "avenel_xd" },
+    "best buy": { "avg_wait_min": 11, "corridor": "route_18_east_brunswick" },
+    "roadie xd": { "avg_wait_min": 14, "corridor": "new_brunswick_xd" }
+  }
+}

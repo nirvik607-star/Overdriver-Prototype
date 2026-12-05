@@ -1,0 +1,32 @@
+name: Overdriver
+options:
+  bundleIdPrefix: com.nirvikpatel
+  deploymentTarget:
+    iOS: "26.0"
+settings:
+  base:
+    DEVELOPMENT_TEAM: VU395MB77R
+    SWIFT_VERSION: "6.0"
+targets:
+  Overdriver:
+    type: application
+    platform: iOS
+    sources:
+      - path: App
+      - path: Capture
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Overdriver
+        ITSAppUsesNonExemptEncryption: false
+        NSLocationWhenInUseUsageDescription: "Overdriver tracks shift mileage for IRS tax shield and deadhead distance."
+        NSLocationAlwaysAndWhenInUseUsageDescription: "Overdriver tracks shift mileage while driving."
+    entitlements:
+      path: App/Overdriver.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.nirvikpatel.overdriver
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.nirvikpatel.overdriver
+        PRODUCT_NAME: Overdriver
