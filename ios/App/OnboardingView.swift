@@ -10,7 +10,7 @@ struct OnboardingView: View {
         var systemInfo = utsname()
         uname(&systemInfo)
         let model = withUnsafePointer(to: &systemInfo.machine) {
-            $0.withMemoryRebound(to: CChar.self, capacity: 1) { String(validatingUTF8: $0) ?? "" }
+            $0.withMemoryRebound(to: CChar.self, capacity: 1) { String(validatingCString: $0) ?? "" }
         }
         // iPhone 15 Pro (iPhone16,1/2), 16/17 series all have Action Button
         return !model.hasPrefix("iPhone14") && !model.hasPrefix("iPhone13")

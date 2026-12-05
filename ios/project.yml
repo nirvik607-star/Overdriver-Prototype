@@ -19,6 +19,12 @@ targets:
       properties:
         CFBundleDisplayName: Overdriver
         ITSAppUsesNonExemptEncryption: false
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
         NSLocationWhenInUseUsageDescription: "Overdriver tracks shift mileage for IRS tax shield and deadhead distance."
         NSLocationAlwaysAndWhenInUseUsageDescription: "Overdriver tracks shift mileage while driving."
     entitlements:
