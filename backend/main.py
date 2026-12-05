@@ -95,6 +95,15 @@ class ShiftRequest(BaseModel):
     timestamp_iso: str | None = None
 
 
+@app.get("/")
+def root() -> dict[str, object]:
+    return {
+        "status": "ok",
+        "service": "overdriver",
+        "endpoints": ["/health", "/v1/ingest", "/v1/feedback", "/v1/referral", "/v1/shifts"],
+    }
+
+
 @app.get("/health")
 def health() -> dict[str, str]:
     return {"status": "ok", "service": "overdriver"}
