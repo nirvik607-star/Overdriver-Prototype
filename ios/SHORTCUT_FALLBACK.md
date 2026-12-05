@@ -1,6 +1,6 @@
 # 2-Block iOS Shortcut Fallback (Tonight's Zero-Risk Backup)
 
-If Xcode Cloud / TestFlight slips past **5:00 PM EST**, build this 2-block Apple Shortcut on your **iPhone 17 Pro** and bind it to your **Action Button**:
+If Xcode Cloud / TestFlight slips past **5:00 PM EST**, build this 2-block Apple Shortcut on your **iPhone 17 Pro** and bind it to your **Floating Persistent Accessibility Button** (`Settings → Accessibility → Touch → AssistiveTouch → ON → Single-Tap → <Shortcut Name>`):
 
 1. **Take Screenshot**
 2. **Extract Text from Image** *(built-in Apple Shortcuts action — uses on-device Vision OCR)*

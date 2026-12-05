@@ -6,24 +6,15 @@ struct OnboardingView: View {
     @State private var bearerToken = UserDefaults(suiteName: OverdriverConfig.suiteName)?.string(forKey: "bearerToken") ?? ""
     @State private var testResult = ""
 
-    private var hasActionButton: Bool {
-        var systemInfo = utsname()
-        uname(&systemInfo)
-        let model = withUnsafePointer(to: &systemInfo.machine) {
-            $0.withMemoryRebound(to: CChar.self, capacity: 1) { String(validatingCString: $0) ?? "" }
-        }
-        // iPhone 15 Pro (iPhone16,1/2), 16/17 series all have Action Button
-        return !model.hasPrefix("iPhone14") && !model.hasPrefix("iPhone13")
-    }
-
     var body: some View {
         NavigationStack {
             Form {
-                Section("1. Capture Trigger (\(hasActionButton ? "Action Button" : "AssistiveTouch"))") {
-                    Text(hasActionButton
-                         ? "iPhone 15 Pro / 16 / 17 Pro detected: Bind Action Button -> Shortcut -> Score Offer."
-                         : "Bind AssistiveTouch Single-Tap -> Shortcut -> Score Offer.")
+                Section("1. Floating OCR Button (AssistiveTouch)") {
+                    Text("Settings → Accessibility → Touch → AssistiveTouch → ON → Single-Tap → Shortcut (Score Delivery Offer).")
                         .font(.subheadline)
+                    Text("Tip: Set Idle Opacity to 35% so the floating button stays unobtrusive over DoorDash & Roadie.")
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
                 }
                 Section("2. Backend Connection") {
                     TextField("HTTPS Backend URL", text: $backendURL)
