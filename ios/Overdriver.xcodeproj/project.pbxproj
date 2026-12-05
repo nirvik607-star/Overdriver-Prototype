@@ -1,0 +1,317 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2BE946057D9363A44C8CE5DB /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CBF2D5B69FAC74291E357C5 /* OnboardingView.swift */; };
+		4490C875B7B2199AA5AA6E4F /* ShiftDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6FB059020F3D6C11248FDC9 /* ShiftDashboardView.swift */; };
+		4CCA87B6FE8487678688A94A /* ScoreOfferIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73919A5A0759BFB6A7B0FA27 /* ScoreOfferIntent.swift */; };
+		7AB354CB8BAAD3D14BD7A11F /* OverdriverApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 436B6EF01EE5739C5E9D6C64 /* OverdriverApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0EEB62CF6E716BCADBB7359C /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
+		1F03227E83588B944E9B67E6 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
+		245844B28AE50CB6ECB34F47 /* Overdriver.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Overdriver.entitlements; sourceTree = "<group>"; };
+		436B6EF01EE5739C5E9D6C64 /* OverdriverApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverdriverApp.swift; sourceTree = "<group>"; };
+		5015F84D1035A415890D88E2 /* Overdriver.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Overdriver.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		73919A5A0759BFB6A7B0FA27 /* ScoreOfferIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreOfferIntent.swift; sourceTree = "<group>"; };
+		7CBF2D5B69FAC74291E357C5 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		B399A2D23201814105C5C786 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E6FB059020F3D6C11248FDC9 /* ShiftDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShiftDashboardView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2B3AF7978751B76658844511 = {
+			isa = PBXGroup;
+			children = (
+				40BDAA326D412B0A6507F55E /* App */,
+				C7A676DA427B17CA588C467D /* Capture */,
+				559C3864A6CA8B1DEB770B9D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		40BDAA326D412B0A6507F55E /* App */ = {
+			isa = PBXGroup;
+			children = (
+				1F03227E83588B944E9B67E6 /* .gitkeep */,
+				B399A2D23201814105C5C786 /* Info.plist */,
+				7CBF2D5B69FAC74291E357C5 /* OnboardingView.swift */,
+				245844B28AE50CB6ECB34F47 /* Overdriver.entitlements */,
+				436B6EF01EE5739C5E9D6C64 /* OverdriverApp.swift */,
+				E6FB059020F3D6C11248FDC9 /* ShiftDashboardView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		559C3864A6CA8B1DEB770B9D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5015F84D1035A415890D88E2 /* Overdriver.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C7A676DA427B17CA588C467D /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				0EEB62CF6E716BCADBB7359C /* .gitkeep */,
+				73919A5A0759BFB6A7B0FA27 /* ScoreOfferIntent.swift */,
+			);
+			path = Capture;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E59C4874C200445A5DA1CC37 /* Overdriver */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1D8417971FC4A4959DC6AC49 /* Build configuration list for PBXNativeTarget "Overdriver" */;
+			buildPhases = (
+				47E2663FF1E01F5FABFB01A9 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Overdriver;
+			packageProductDependencies = (
+			);
+			productName = Overdriver;
+			productReference = 5015F84D1035A415890D88E2 /* Overdriver.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AECE4DC908D2E034773D368C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					E59C4874C200445A5DA1CC37 = {
+						DevelopmentTeam = VU395MB77R;
+					};
+				};
+			};
+			buildConfigurationList = 70E27727EFABCFD0C4537E76 /* Build configuration list for PBXProject "Overdriver" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 2B3AF7978751B76658844511;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 559C3864A6CA8B1DEB770B9D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E59C4874C200445A5DA1CC37 /* Overdriver */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		47E2663FF1E01F5FABFB01A9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2BE946057D9363A44C8CE5DB /* OnboardingView.swift in Sources */,
+				7AB354CB8BAAD3D14BD7A11F /* OverdriverApp.swift in Sources */,
+				4CCA87B6FE8487678688A94A /* ScoreOfferIntent.swift in Sources */,
+				4490C875B7B2199AA5AA6E4F /* ShiftDashboardView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		493ECAACB697733EEFEB452B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Overdriver.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.nirvikpatel.overdriver;
+				PRODUCT_NAME = Overdriver;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		86CB61892DFC6BBED9160902 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = VU395MB77R;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		B3DF25375FA6B4E570B0CE4F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = VU395MB77R;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		E59E3008FB527FCF77A50401 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Overdriver.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.nirvikpatel.overdriver;
+				PRODUCT_NAME = Overdriver;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1D8417971FC4A4959DC6AC49 /* Build configuration list for PBXNativeTarget "Overdriver" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E59E3008FB527FCF77A50401 /* Debug */,
+				493ECAACB697733EEFEB452B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		70E27727EFABCFD0C4537E76 /* Build configuration list for PBXProject "Overdriver" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				86CB61892DFC6BBED9160902 /* Debug */,
+				B3DF25375FA6B4E570B0CE4F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AECE4DC908D2E034773D368C /* Project object */;
+}
