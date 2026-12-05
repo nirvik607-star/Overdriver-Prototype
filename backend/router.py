@@ -10,7 +10,7 @@ Platform = Literal["doordash", "ubereats", "roadie", "unknown"]
 DocType = Literal["OFFER_CARD", "EARNINGS_SUMMARY", "RECEIPT"]
 
 _DOORDASH_RE = re.compile(
-    r"\b(doordash|dasher|dash\s*now|guaranteed\s*\(incl\.\s*tips\)|total\s*may\s*be\s*higher|accept\s*by|decline)\b",
+    r"\b(doordash|dasher|dash\s*now|guaranteed|incl\.\s*tips|total\s*may\s*be\s*higher|accept\s*by|decline|customer\s*dropoff|all\s*orders\s*are\s*picked\s*up\s*at\s*the\s*same\s*facility|deliver\s*by)\b",
     re.IGNORECASE,
 )
 _UBEREATS_RE = re.compile(
@@ -37,7 +37,7 @@ _OFFER_HINT_RE = re.compile(
 
 _PAYOUT_RE = re.compile(r"\$\s*(\d+(?:\.\d{1,2})?)")
 _MILES_RE = re.compile(r"(\d+(?:\.\d+)?)\s*(?:mi|miles)\b", re.IGNORECASE)
-_STOPS_RE = re.compile(r"\b(\d+)\s*(?:stops?|deliveries|drop[- ]?offs?)\b", re.IGNORECASE)
+_STOPS_RE = re.compile(r"\b(\d+)\s*(?:stops?|orders?|deliveries|drop[- ]?offs?)\b", re.IGNORECASE)
 _DURATION_MIN_RE = re.compile(r"\b(\d+)\s*(?:min|mins|minutes)\b", re.IGNORECASE)
 _DURATION_HR_RE = re.compile(r"\b(\d+(?:\.\d+)?)\s*(?:hr|hrs|hour|hours)\b", re.IGNORECASE)
 

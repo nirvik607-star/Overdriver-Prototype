@@ -24,6 +24,12 @@
     "raw_ocr_text": "Uber Eats\n$11.80 Includes expected tip\nDelivery (24 min) • 4.2 mi"
   },
   {
+    "name": "doordash_real_bamboo_china_2orders",
+    "platform": "doordash",
+    "doc_type": "OFFER_CARD",
+    "raw_ocr_text": "$13.50 G\nuaranteed (incl. tips)\n5.2 mi\nDeliver by 7:41 PM\nPickup\nBamboo China (2 orders)\nCustomer dropoff\nCustomer dropoff\nAll orders are picked up at the same facility\nAccept\n46"
+  },
+  {
     "name": "doordash_earnings_summary",
     "platform": "doordash",
     "doc_type": "EARNINGS_SUMMARY",

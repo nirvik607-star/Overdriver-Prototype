@@ -42,6 +42,7 @@
     "wawa": { "avg_wait_min": 5, "corridor": "route_9_marlboro" },
     "home depot": { "avg_wait_min": 12, "corridor": "avenel_xd" },
     "best buy": { "avg_wait_min": 11, "corridor": "route_18_east_brunswick" },
+    "bamboo china": { "avg_wait_min": 7, "corridor": "route_9_marlboro" },
     "roadie xd": { "avg_wait_min": 14, "corridor": "new_brunswick_xd" }
   }
 }

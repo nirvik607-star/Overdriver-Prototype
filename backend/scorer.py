@@ -65,7 +65,8 @@ def _deterministic_score(
         total_min = parsed.est_minutes * traffic_mult + (wait_min * 0.5)
     else:
         drive_min = (miles / 25.0) * 60.0 * traffic_mult
-        total_min = max(12.0, drive_min + wait_min)
+        extra_stop_min = max(0, parsed.stops - 1) * 4.5
+        total_min = max(12.0, drive_min + wait_min + extra_stop_min)
 
     est_hourly = round((net_payout / total_min) * 60.0, 2) if total_min > 0 else 0.0
     est_dpm = round(net_payout / max(miles, 0.5), 2)
