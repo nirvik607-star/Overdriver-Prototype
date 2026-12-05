@@ -72,10 +72,14 @@ def _deterministic_score(
     est_dpm = round(net_payout / max(miles, 0.5), 2)
 
     if parsed.platform == "roadie":
-        take = est_hourly >= 28.0 or (parsed.is_roadie_xd and est_hourly >= 25.0)
+        if parsed.is_roadie_xd:
+            take = est_hourly >= 30.0
+        else:
+            take = est_hourly >= 28.0 and est_dpm >= 1.25
     else:
-        floor = 20.0 if homeward_bonus else 23.0
-        take = est_hourly >= floor and est_dpm >= 1.40
+        floor_hr = 22.0 if homeward_bonus else 25.0
+        floor_dpm = 1.50 if homeward_bonus else 1.75
+        take = payout >= 7.0 and est_hourly >= floor_hr and est_dpm >= floor_dpm
 
     verdict = "TAKE" if take else "SKIP"
     action = "Take it" if take else "Skip it"
