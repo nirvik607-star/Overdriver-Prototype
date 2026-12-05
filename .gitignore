@@ -1,0 +1,20 @@
+# Environment & secrets
+.env
+*.p8
+*.mobileprovision
+*.cer
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+*.sqlite3
+
+# macOS / Xcode
+.DS_Store
+DerivedData/
+*.xcuserdata
+xcuserdata/
+build/
