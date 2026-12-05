@@ -18,6 +18,24 @@ HOME_LNG = -74.246
 NB_XD_LAT = 40.486
 NB_XD_LNG = -74.451
 
+DOORDASH_HOTSPOTS = [
+    ("Route 9 Marlboro Plaza", 40.335, -74.293),
+    ("Route 9 Manalapan", 40.289, -74.316),
+    ("Route 18 East Brunswick", 40.428, -74.384),
+    ("Route 9 and 33 Freehold", 40.251, -74.294),
+]
+
+
+def nearest_doordash_hotspot(lat: float | None, lng: float | None) -> tuple[str, float]:
+    ref_lat = lat if lat is not None else HOME_LAT
+    ref_lng = lng if lng is not None else HOME_LNG
+    best_name, best_dist = DOORDASH_HOTSPOTS[0][0], 999.0
+    for name, hlat, hlng in DOORDASH_HOTSPOTS:
+        d = haversine_miles(ref_lat, ref_lng, hlat, hlng)
+        if d < best_dist:
+            best_name, best_dist = name, d
+    return best_name, best_dist
+
 
 def haversine_miles(lat1: float, lng1: float, lat2: float, lng2: float) -> float:
     r = 3958.8
@@ -107,13 +125,20 @@ def score_offer(
     shift_end_iso: str | None,
     captured_at_iso: str | None,
 ) -> dict[str, Any]:
-    deadhead = (
-        haversine_miles(current_lat, current_lng, NB_XD_LAT, NB_XD_LNG)
-        if (current_lat is not None and current_lng is not None)
-        else 0.0
-    )
+    if parsed.platform == "roadie":
+        deadhead = (
+            haversine_miles(current_lat, current_lng, NB_XD_LAT, NB_XD_LNG)
+            if (current_lat is not None and current_lng is not None)
+            else 0.0
+        )
+        hotspot_name = "New Brunswick XD"
+    else:
+        hotspot_name, deadhead = nearest_doordash_hotspot(current_lat, current_lng)
+
     homeward_bonus = _homeward_bonus_active(shift_end_iso, captured_at_iso)
     base = _deterministic_score(parsed, wait_min, traffic_mult, vehicle_cpm_usd, deadhead, homeward_bonus)
+    if base["verdict"] == "TAKE" and parsed.platform != "roadie":
+        base["spoken_reason"] += f" Stage {hotspot_name} next."
 
     if parsed.doc_type != "OFFER_CARD":
         base["deadhead_miles_to_hotspot"] = deadhead
